@@ -37,14 +37,14 @@ nav:
     url: "/orgs"
   - title: Testimonials
     url: "/testimonials"
-  - title: Software Development (Platforms and Activity)
-    url: "/dev"
   - title: Percussio
     url: "/percussio"
   - title: Audio Resources
     url: "/audio"
   - title: Contact
     url: "/contact"
+  - title: The 1677-89 (or Second) London Baptist Confession of Faith (1689LBC/2LBCF)
+    url: "/1680LBC"
 
 environment: prod
 
